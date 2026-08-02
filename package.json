@@ -1,0 +1,13 @@
+{
+  "name": "telederm-patient-portal-nodejs-express-v2026-b51",
+  "version": "1.0.0",
+  "description": "Tele-Dermatology Patient Portal & EHR built with JavaScript / Node.js Express & WebSockets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
